@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Forecast Cards</title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1 class="title">Current Weather</h1>
+        <p class="subtitle">Use the dropdown or search to load a new city card.</p>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Controls -->
+      <section class="controls" aria-label="Weather controls">
+        <div class="control-group">
+          <label for="locationSelect">Choose a location</label>
+          <!-- IMPORTANT: does NOT include Oakville/Toronto/Vancouver -->
+          <select id="locationSelect">
+            <option value="Montreal">Montreal</option>
+            <option value="Calgary">Calgary</option>
+            <option value="Ottawa">Ottawa</option>
+            <option value="Halifax">Halifax</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="cityInput">Search a city</label>
+          <div class="search-row">
+            <input id="cityInput" type="text" placeholder="e.g., Seoul" />
+            <button id="searchBtn" type="button">Search</button>
+          </div>
+          <p id="searchError" class="error-msg" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <!-- Cards -->
+      <section class="cards" aria-label="Weather cards">
+        <!-- New interactive card (shows BEFORE the 3 fixed cards) -->
+        <article class="weather-card orange" id="interactiveCard">
+          <p class="top">Select or search a city</p>
+          <h2 class="city">Interactive Card</h2>
+
+          <div class="center">
+            <img class="icon" alt="" />
+            <p class="temp">--°C</p>
+            <p class="desc">—</p>
+          </div>
+
+          <p class="bottom">Updated: —</p>
+        </article>
+
+        <!-- Fixed cards -->
+        <article class="weather-card blue" data-city="Oakville">
+          <p class="top">Loading...</p>
+          <h2 class="city">Oakville</h2>
+
+          <div class="center">
+            <img class="icon" alt="" />
+            <p class="temp">--°C</p>
+            <p class="desc">—</p>
+          </div>
+
+          <p class="bottom">Updated: —</p>
+        </article>
+
+        <article class="weather-card orange" data-city="Toronto">
+          <p class="top">Loading...</p>
+          <h2 class="city">Toronto</h2>
+
+          <div class="center">
+            <img class="icon" alt="" />
+            <p class="temp">--°C</p>
+            <p class="desc">—</p>
+          </div>
+
+          <p class="bottom">Updated: —</p>
+        </article>
+
+        <article class="weather-card navy" data-city="Vancouver">
+          <p class="top">Loading...</p>
+          <h2 class="city">Vancouver</h2>
+
+          <div class="center">
+            <img class="icon" alt="" />
+            <p class="temp">--°C</p>
+            <p class="desc">—</p>
+          </div>
+
+          <p class="bottom">Updated: —</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Powered by WeatherAPI.com</p>
+      </div>
+    </footer>
+
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>
