@@ -1,6 +1,6 @@
 console.log("forecast cards");
 
-const apiKey = "7a1647cab6734ab280632647261702";
+const apiKey = "";
 
 // Controls
 const locationSelect = document.querySelector("#locationSelect");
